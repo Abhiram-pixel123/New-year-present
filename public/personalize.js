@@ -7,7 +7,7 @@
 ------------------------------------------------------------------- */
 window.PERSONAL = {
   herName: "Hasini",
-  myName: "Ajay",
+  myName: "Abhiram",
 
   // One or more real memories. Each becomes its own paragraph in the letter.
   // For example: ["First memory.", "Second memory."]  While it is empty, the letter skips it.
