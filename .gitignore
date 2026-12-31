@@ -4,3 +4,6 @@ dist
 site/personalize.js
 site/photos
 site/music
+public/photos/*.jpg
+public/photos/*.jpeg
+public/photos/*.png
